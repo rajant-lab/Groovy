@@ -1,0 +1,5 @@
+{
+  "name": "Groovy",
+  "description": "A minimalist, high-performance web groovebox featuring a 16-step sequencer, dual-oscillator synth, and AI-powered pattern generation using Gemini.",
+  "requestFramePermissions": []
+}
